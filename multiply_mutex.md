@@ -1,4 +1,4 @@
-## declaration
+## Declaration
 ```c++
     struct multiply_mutex {
         std::vector<mutex_unify> mu;
