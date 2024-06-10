@@ -26,4 +26,16 @@
 ```
 This class provides write race protection for any class and allows reading from any thread. The `mutex` variable is public to allow usage for condition variables but not for any other purpose. _DO NOT USE THE INTERNAL MUTEX WHEN YOU ARE IN THE GET/SET METHODS_.
 
-Internally, this class uses [task_rw_mutex ](https://github.com/Melnytskyi/fast_task/wiki/task_rw_mutex), [read_lock ](https://github.com/Melnytskyi/fast_task/wiki/read_lock) and [write_lock](https://github.com/Melnytskyi/fast_task/wiki/write_lock)
+Internally, this class uses [task_rw_mutex](https://github.com/Melnytskyi/fast_task/wiki/task_rw_mutex), [read_lock](https://github.com/Melnytskyi/fast_task/wiki/read_lock) and [write_lock](https://github.com/Melnytskyi/fast_task/wiki/write_lock)
+
+## Usage
+```c++
+protected_value<int> value;
+//...
+value.get([](int i){
+    //...
+});
+value.set([](int& i){
+    i++;
+});
+```
