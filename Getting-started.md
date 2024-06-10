@@ -6,7 +6,7 @@ There you can find for this library documentation with examples.
 
 * [multiply_mutex](https://github.com/Melnytskyi/fast_task/wiki/multiply_mutex)
 * [mutex_unify](https://github.com/Melnytskyi/fast_task/wiki/mutex_unify)
-* [https://github.com/Melnytskyi/fast_task/wiki/protected_value](https://github.com/Melnytskyi/fast_task/wiki/protected_value)
+* [protected_value](https://github.com/Melnytskyi/fast_task/wiki/protected_value)
 * [read_lock](https://github.com/Melnytskyi/fast_task/wiki/read_lock)
 * [task](https://github.com/Melnytskyi/fast_task/wiki/task)
 * [task_cancellation](https://github.com/Melnytskyi/fast_task/wiki/task_cancellation)
